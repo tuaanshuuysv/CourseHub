@@ -127,8 +127,8 @@ export default function AdminCoursesPage() {
       </div>
 
       <div className="ch-card ch-card--pad">
-        <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, marginBottom: 18, flexWrap: 'wrap' }}>
-          <div style={{ position: 'relative', width: 320, maxWidth: '100%' }}>
+        <div className="ch-filter-bar" style={{ marginBottom: 18 }}>
+          <div style={{ position: 'relative', width: 290, flexShrink: 0 }}>
             <FaSearch size={13} style={{ position: 'absolute', left: 13, top: 13, color: 'var(--ink-muted)' }} />
             <input
               className="ch-input"
@@ -141,7 +141,7 @@ export default function AdminCoursesPage() {
               placeholder="Search course title or educator..."
             />
           </div>
-          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+          <div className="ch-tab-strip">
             {['All', 'Pending', 'Live', 'Draft', 'Rejected', 'Blocked'].map((st) => {
               const count =
                 st === 'All'

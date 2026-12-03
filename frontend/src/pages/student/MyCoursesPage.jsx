@@ -59,18 +59,9 @@ export default function MyCoursesPage() {
       }
     >
       <div className="ch-card ch-card--pad">
-        <div
-          style={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            gap: 12,
-            marginBottom: 18,
-            flexWrap: 'wrap',
-          }}
-        >
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-            <div style={{ position: 'relative', width: 300, maxWidth: '100%' }}>
+        <div className="ch-filter-bar" style={{ marginBottom: 18 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexShrink: 0 }}>
+            <div style={{ position: 'relative', width: 280 }}>
               <FaSearch size={13} style={{ position: 'absolute', left: 13, top: 13, color: 'var(--ink-muted)' }} />
               <input
                 className="ch-input"
@@ -81,7 +72,7 @@ export default function MyCoursesPage() {
               />
             </div>
 
-            <div style={{ display: 'flex', gap: 6 }}>
+            <div className="ch-tab-strip">
               {[
                 { key: 'all', label: 'All' },
                 { key: 'in_progress', label: 'In Progress' },

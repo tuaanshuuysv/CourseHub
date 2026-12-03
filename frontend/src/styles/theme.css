@@ -426,22 +426,25 @@ button, input, select, textarea {
   color: var(--ink-muted);
 }
 
-/* He thong tab danh muc kieu Udemy */
+/* He thong tab danh muc kieu Udemy luon nam tren 1 hang ngang */
 .ch-udemy-tabs {
   display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
+  gap: 18px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
   border-bottom: 1px solid var(--border);
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 .ch-udemy-tab {
   background: transparent;
   border: none;
   border-bottom: 2px solid transparent;
   padding: 10px 2px;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 700;
   white-space: nowrap;
+  flex-shrink: 0;
   color: var(--ink-muted);
   cursor: pointer;
   transition: color 0.15s ease, border-color 0.15s ease;
@@ -452,6 +455,26 @@ button, input, select, textarea {
 .ch-udemy-tab--active {
   color: var(--ink);
   border-bottom-color: var(--ink);
+}
+
+/* Thanh bo loc va day tab nam ngang dung chung cho tat ca man hinh */
+.ch-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.ch-tab-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  flex-shrink: 0;
 }
 
 /* The danh muc noi bat (Top Categories) kieu Udemy-Clone */

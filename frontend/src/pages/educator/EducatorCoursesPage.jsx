@@ -87,17 +87,8 @@ export default function EducatorCoursesPage() {
       }
     >
       <div className="ch-card ch-card--pad">
-        <div
-          style={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            gap: 12,
-            marginBottom: 18,
-            flexWrap: 'wrap',
-          }}
-        >
-          <div style={{ position: 'relative', width: 300, maxWidth: '100%' }}>
+        <div className="ch-filter-bar" style={{ marginBottom: 18 }}>
+          <div style={{ position: 'relative', width: 280, flexShrink: 0 }}>
             <FaSearch size={13} style={{ position: 'absolute', left: 13, top: 13, color: 'var(--ink-muted)' }} />
             <input
               className="ch-input"
@@ -108,7 +99,7 @@ export default function EducatorCoursesPage() {
             />
           </div>
 
-          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+          <div className="ch-tab-strip">
             {STATUS_TABS.map((st) => (
               <button
                 key={st}
