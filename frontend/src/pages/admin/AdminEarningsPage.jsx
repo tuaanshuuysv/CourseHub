@@ -48,7 +48,7 @@ export default function AdminEarningsPage() {
     options: {
       chart: { toolbar: { show: false }, fontFamily: 'Inter, sans-serif' },
       colors: ['#a435f0'],
-      plotOptions: { bar: { borderRadius: 6, columnWidth: '48%' } },
+      plotOptions: { bar: { borderRadius: 0, columnWidth: '48%' } },
       dataLabels: { enabled: false },
       xaxis: { categories: data.monthlyRevenue.map((s) => s.month) },
       yaxis: { labels: { formatter: (val) => `$${Math.round(val)}` } },

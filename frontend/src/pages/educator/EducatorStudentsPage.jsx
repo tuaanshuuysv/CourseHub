@@ -111,7 +111,7 @@ export default function EducatorStudentsPage() {
                 key={c.courseId}
                 style={{
                   padding: '10px 12px',
-                  borderRadius: 10,
+                  borderRadius: 0,
                   background: 'var(--bg-canvas)',
                   border: '1px solid var(--border)',
                   display: 'grid',

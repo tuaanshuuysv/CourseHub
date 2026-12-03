@@ -193,7 +193,7 @@ export default function StudentDashboardPage() {
                       gap: 14,
                       alignItems: 'center',
                       padding: 12,
-                      borderRadius: 14,
+                      borderRadius: 0,
                       background: 'var(--bg-canvas)',
                       border: '1px solid var(--border)',
                     }}
@@ -201,7 +201,7 @@ export default function StudentDashboardPage() {
                     <img
                       src={c.thumbnail || '/media/courses/01.jpg'}
                       alt={c.title}
-                      style={{ width: 92, height: 62, objectFit: 'cover', borderRadius: 10 }}
+                      style={{ width: 92, height: 62, objectFit: 'cover', borderRadius: 0 }}
                     />
                     <div>
                       <div style={{ fontWeight: 700, fontSize: '0.94rem' }}>{c.title}</div>
@@ -237,7 +237,7 @@ export default function StudentDashboardPage() {
                 style={{
                   textAlign: 'center',
                   padding: '8px 4px',
-                  borderRadius: 10,
+                  borderRadius: 0,
                   fontSize: '0.74rem',
                   fontWeight: 700,
                   background: day.active ? 'var(--teal)' : 'var(--bg-subtle)',
@@ -253,7 +253,7 @@ export default function StudentDashboardPage() {
           <div
             style={{
               padding: 14,
-              borderRadius: 12,
+              borderRadius: 0,
               background: 'var(--bg-canvas)',
               border: '1px solid var(--border)',
             }}

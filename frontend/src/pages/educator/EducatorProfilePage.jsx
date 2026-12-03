@@ -327,7 +327,7 @@ export default function EducatorProfilePage() {
                           gap: 8,
                           alignItems: 'center',
                           padding: 10,
-                          borderRadius: 10,
+                          borderRadius: 0,
                           background: 'var(--bg-canvas)',
                           border: '1px solid var(--border)',
                         }}
@@ -407,7 +407,7 @@ export default function EducatorProfilePage() {
                           gap: 10,
                           alignItems: 'center',
                           padding: 10,
-                          borderRadius: 10,
+                          borderRadius: 0,
                           background: 'var(--bg-canvas)',
                           border: '1px solid var(--border)',
                         }}
@@ -469,7 +469,7 @@ export default function EducatorProfilePage() {
                           key={idx}
                           style={{
                             padding: 10,
-                            borderRadius: 10,
+                            borderRadius: 0,
                             background: 'var(--bg-canvas)',
                             border: '1px solid var(--border)',
                             fontSize: '0.84rem',
@@ -504,7 +504,7 @@ export default function EducatorProfilePage() {
                             alignItems: 'center',
                             gap: 10,
                             padding: 8,
-                            borderRadius: 10,
+                            borderRadius: 0,
                             background: 'var(--bg-canvas)',
                             border: '1px solid var(--border)',
                           }}
@@ -512,7 +512,7 @@ export default function EducatorProfilePage() {
                           <img
                             src={cert.imageUrl}
                             alt={cert.name}
-                            style={{ width: 54, height: 42, objectFit: 'cover', borderRadius: 6 }}
+                            style={{ width: 54, height: 42, objectFit: 'cover', borderRadius: 0 }}
                           />
                           <span style={{ fontSize: '0.84rem', fontWeight: 600 }}>{cert.name}</span>
                         </a>

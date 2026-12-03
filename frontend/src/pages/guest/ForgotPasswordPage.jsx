@@ -55,7 +55,7 @@ export default function ForgotPasswordPage() {
   return (
     <AuthShell title="Reset your password" subtitle="Verify Email OTP and set a new password.">
       {error && (
-        <div className="ch-badge ch-badge--danger" style={{ width: '100%', padding: '10px 14px', borderRadius: 12, marginBottom: 14 }}>
+        <div className="ch-badge ch-badge--danger" style={{ width: '100%', padding: '10px 14px', borderRadius: 0, marginBottom: 14 }}>
           {error}
         </div>
       )}
@@ -71,7 +71,7 @@ export default function ForgotPasswordPage() {
         </div>
       ) : step === 'reset' ? (
         <form onSubmit={handleReset} style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-          <div style={{ background: 'var(--teal-soft)', padding: 14, borderRadius: 12, fontSize: '0.86rem' }}>
+          <div style={{ background: 'var(--teal-soft)', padding: 14, borderRadius: 0, fontSize: '0.86rem' }}>
             <FaShieldAlt style={{ color: 'var(--teal)', marginRight: 6 }} />
             A 6-digit reset OTP has been sent to <strong>{email}</strong>. Check your inbox or Spam folder.
           </div>

@@ -54,7 +54,7 @@ export default function AdminSettingsPage() {
           <div
             style={{
               padding: 14,
-              borderRadius: 12,
+              borderRadius: 0,
               background: 'var(--bg-canvas)',
               border: '1px solid var(--border)',
               display: 'flex',

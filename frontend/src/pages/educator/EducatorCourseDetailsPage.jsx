@@ -166,7 +166,7 @@ export default function EducatorCourseDetailsPage() {
               Close Player
             </button>
           </div>
-          <video key={previewLecture._id} controls autoPlay style={{ width: '100%', maxHeight: 400, borderRadius: 12 }}>
+          <video key={previewLecture._id} controls autoPlay style={{ width: '100%', maxHeight: 400, borderRadius: 0 }}>
             <source src={previewLecture.videoUrl || '/media/videos/720p.mp4'} type="video/mp4" />
           </video>
         </div>
@@ -184,7 +184,7 @@ export default function EducatorCourseDetailsPage() {
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
               {(course.curriculum || []).map((mod, sIdx) => (
-                <div key={mod._id || sIdx} style={{ border: '1px solid var(--border)', borderRadius: 14, padding: 14 }}>
+                <div key={mod._id || sIdx} style={{ border: '1px solid var(--border)', borderRadius: 0, padding: 14 }}>
                   <div style={{ fontWeight: 800, marginBottom: 10 }}>{mod.section}</div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                     {(mod.lectures || []).map((lec) => {
@@ -195,7 +195,7 @@ export default function EducatorCourseDetailsPage() {
                           key={lec._id}
                           style={{
                             padding: '10px 12px',
-                            borderRadius: 10,
+                            borderRadius: 0,
                             background: 'var(--bg-canvas)',
                             border: '1px solid var(--border)',
                           }}
@@ -231,7 +231,7 @@ export default function EducatorCourseDetailsPage() {
                           {isQuizOpen && qList.length > 0 && (
                             <div style={{ marginTop: 10, paddingTop: 10, borderTop: '1px dashed var(--border)', display: 'flex', flexDirection: 'column', gap: 8 }}>
                               {qList.map((q, qi) => (
-                                <div key={q._id || qi} style={{ fontSize: '0.84rem', background: 'var(--bg-surface)', padding: 10, borderRadius: 8 }}>
+                                <div key={q._id || qi} style={{ fontSize: '0.84rem', background: 'var(--bg-surface)', padding: 10, borderRadius: 0 }}>
                                   <div style={{ fontWeight: 700, marginBottom: 4 }}>
                                     {qi + 1}. {q.question}
                                   </div>
@@ -292,7 +292,7 @@ export default function EducatorCourseDetailsPage() {
           <img
             src={course.thumbnail || '/media/courses/01.jpg'}
             alt={course.title}
-            style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', borderRadius: 12, marginBottom: 14 }}
+            style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', borderRadius: 0, marginBottom: 14 }}
           />
           <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
             <span className="ch-badge ch-badge--teal">{course.category?.name || 'General'}</span>

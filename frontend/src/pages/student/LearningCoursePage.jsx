@@ -440,7 +440,7 @@ export default function LearningCoursePage() {
                 {activeQuestions.map((q, qi) => {
                   const resItem = quizResult?.results?.find((r) => String(r.questionId) === String(q._id));
                   return (
-                    <div key={q._id} style={{ padding: 14, borderRadius: 12, background: 'var(--bg-canvas)' }}>
+                    <div key={q._id} style={{ padding: 14, borderRadius: 0, background: 'var(--bg-canvas)' }}>
                       <div style={{ fontWeight: 700, marginBottom: 8 }}>
                         {qi + 1}. {q.question}
                       </div>
@@ -610,7 +610,7 @@ export default function LearningCoursePage() {
                         <div
                           style={{
                             padding: '10px 12px',
-                            borderRadius: 12,
+                            borderRadius: 0,
                             border: `1px solid ${isPlaying ? 'var(--teal)' : 'var(--border)'}`,
                             background: isPlaying ? 'var(--teal-soft)' : 'var(--bg-surface)',
                             display: 'flex',
@@ -662,7 +662,7 @@ export default function LearningCoursePage() {
                             style={{
                               marginLeft: 18,
                               padding: '7px 10px',
-                              borderRadius: 10,
+                              borderRadius: 0,
                               border: `1px dashed ${isPlaying && quizOpen ? 'var(--teal)' : 'var(--border)'}`,
                               background: isPlaying && quizOpen ? 'var(--teal-soft)' : 'var(--bg-canvas)',
                               color: 'var(--teal-dark)',

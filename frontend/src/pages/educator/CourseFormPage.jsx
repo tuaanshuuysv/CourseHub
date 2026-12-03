@@ -737,7 +737,7 @@ export default function CourseFormPage({ mode = 'create' }) {
                 key={sec.uid}
                 style={{
                   padding: 14,
-                  borderRadius: 14,
+                  borderRadius: 0,
                   background: 'var(--bg-canvas)',
                   border: '1px solid var(--border)',
                   display: 'flex',
@@ -791,7 +791,7 @@ export default function CourseFormPage({ mode = 'create' }) {
                       key={lec.uid}
                       style={{
                         padding: 12,
-                        borderRadius: 12,
+                        borderRadius: 0,
                         background: 'var(--bg-surface)',
                         border: '1px solid var(--border)',
                         display: 'flex',
@@ -911,7 +911,7 @@ export default function CourseFormPage({ mode = 'create' }) {
                         <video
                           key={lec.videoUrl}
                           controls
-                          style={{ width: '100%', maxHeight: 200, borderRadius: 10, background: '#09090b' }}
+                          style={{ width: '100%', maxHeight: 200, borderRadius: 0, background: '#09090b' }}
                         >
                           <source src={lec.videoUrl} type="video/mp4" />
                         </video>
@@ -922,7 +922,7 @@ export default function CourseFormPage({ mode = 'create' }) {
                           style={{
                             marginTop: 4,
                             padding: 12,
-                            borderRadius: 10,
+                            borderRadius: 0,
                             background: 'var(--bg-canvas)',
                             border: '1px dashed var(--teal)',
                             display: 'flex',
@@ -958,7 +958,7 @@ export default function CourseFormPage({ mode = 'create' }) {
                                 key={q.uid}
                                 style={{
                                   padding: 10,
-                                  borderRadius: 10,
+                                  borderRadius: 0,
                                   background: 'var(--bg-surface)',
                                   border: '1px solid var(--border)',
                                   display: 'flex',

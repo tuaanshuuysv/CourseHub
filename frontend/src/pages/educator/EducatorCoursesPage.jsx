@@ -150,7 +150,7 @@ export default function EducatorCoursesPage() {
                           <img
                             src={c.thumbnail || '/media/courses/01.jpg'}
                             alt={c.title}
-                            style={{ width: 70, height: 48, objectFit: 'cover', borderRadius: 10 }}
+                            style={{ width: 70, height: 48, objectFit: 'cover', borderRadius: 0 }}
                           />
                           <div>
                             <div style={{ fontWeight: 700 }}>{c.title}</div>

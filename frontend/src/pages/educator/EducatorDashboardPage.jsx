@@ -186,7 +186,7 @@ export default function EducatorDashboardPage() {
                   alignItems: 'center',
                   gap: 12,
                   padding: 10,
-                  borderRadius: 12,
+                  borderRadius: 0,
                   border: '1px solid var(--border)',
                   background: 'var(--bg-canvas)',
                   opacity: isBlocked ? 0.72 : 1,
@@ -196,7 +196,7 @@ export default function EducatorDashboardPage() {
                     <img
                       src={c.thumbnail || '/media/courses/01.jpg'}
                       alt={c.title}
-                      style={{ width: 64, height: 46, objectFit: 'cover', borderRadius: 8 }}
+                      style={{ width: 64, height: 46, objectFit: 'cover', borderRadius: 0 }}
                     />
                     <div style={{ flex: 1, minWidth: 0 }}>
                       <div

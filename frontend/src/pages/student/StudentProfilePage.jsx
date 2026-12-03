@@ -605,7 +605,7 @@ export default function StudentProfilePage() {
                         border: '1px solid var(--border)',
                         background: '#f7f9fa',
                         padding: 18,
-                        borderRadius: 4,
+                        borderRadius: 0,
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -618,7 +618,7 @@ export default function StudentProfilePage() {
                           width: 152,
                           height: 152,
                           objectFit: 'cover',
-                          borderRadius: 4,
+                          borderRadius: 0,
                           border: '1px solid #1c1d1f',
                         }}
                       />
@@ -667,7 +667,7 @@ export default function StudentProfilePage() {
                               style={{
                                 width: 18,
                                 height: 18,
-                                borderRadius: 4,
+                                borderRadius: 0,
                                 display: 'inline-flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
@@ -831,7 +831,7 @@ export default function StudentProfilePage() {
                     style={{
                       background: '#1c1d1f',
                       color: '#ffffff',
-                      borderRadius: 4,
+                      borderRadius: 0,
                       padding: 26,
                       display: 'flex',
                       justifyContent: 'space-between',
@@ -861,7 +861,7 @@ export default function StudentProfilePage() {
                     <div
                       style={{
                         padding: 18,
-                        borderRadius: 4,
+                        borderRadius: 0,
                         background: '#fffbeb',
                         border: '1px solid #f5d061',
                         borderLeft: '4px solid #b4690e',
@@ -928,13 +928,13 @@ export default function StudentProfilePage() {
                                 alignItems: 'center',
                                 gap: 12,
                                 padding: 10,
-                                borderRadius: 4,
+                                borderRadius: 0,
                               }}
                             >
                               <img
                                 src={cert.imageUrl}
                                 alt={cert.name}
-                                style={{ width: 64, height: 48, objectFit: 'cover', borderRadius: 4, border: '1px solid var(--border)' }}
+                                style={{ width: 64, height: 48, objectFit: 'cover', borderRadius: 0, border: '1px solid var(--border)' }}
                               />
                               <div style={{ minWidth: 0, flex: 1 }}>
                                 <div style={{ fontSize: '0.85rem', fontWeight: 700, color: 'var(--ink)' }}>{cert.name}</div>
@@ -1193,7 +1193,7 @@ export default function StudentProfilePage() {
                                     width: 84,
                                     height: 58,
                                     objectFit: 'cover',
-                                    borderRadius: 4,
+                                    borderRadius: 0,
                                     border: '1px solid #1c1d1f',
                                   }}
                                 />

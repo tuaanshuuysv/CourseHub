@@ -181,7 +181,7 @@ export default function AdminCategoriesPage() {
                     <tr key={cat._id}>
                       <td>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                          <span style={{ width: 12, height: 12, borderRadius: 4, background: cat.color || '#0f766e', flexShrink: 0 }} />
+                          <span style={{ width: 12, height: 12, borderRadius: 0, background: cat.color || '#0f766e', flexShrink: 0 }} />
                           <div>
                             <strong>{cat.name}</strong>
                             {cat.description && (

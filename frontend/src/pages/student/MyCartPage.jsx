@@ -162,7 +162,7 @@ export default function MyCartPage() {
                       gap: 14,
                       alignItems: 'center',
                       padding: 14,
-                      borderRadius: 14,
+                      borderRadius: 0,
                       background: 'var(--bg-canvas)',
                       border: '1px solid var(--border)',
                     }}
@@ -179,7 +179,7 @@ export default function MyCartPage() {
                     <img
                       src={item.thumbnail || '/media/courses/01.jpg'}
                       alt={item.title}
-                      style={{ width: 115, height: 70, objectFit: 'cover', borderRadius: 10 }}
+                      style={{ width: 115, height: 70, objectFit: 'cover', borderRadius: 0 }}
                     />
                     <div>
                       <span className="ch-badge ch-badge--teal">{item.category?.name || 'General'}</span>

@@ -203,7 +203,7 @@ export default function AdminCourseDetailsPage() {
             </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
               {(course.curriculum || []).map((sec, sIdx) => (
-                <div key={sec._id || sIdx} style={{ border: '1px solid var(--border)', borderRadius: 14, overflow: 'hidden' }}>
+                <div key={sec._id || sIdx} style={{ border: '1px solid var(--border)', borderRadius: 0, overflow: 'hidden' }}>
                   <div
                     style={{
                       padding: '12px 16px',
@@ -280,7 +280,7 @@ export default function AdminCourseDetailsPage() {
                                   key={q._id || qi}
                                   style={{
                                     padding: 10,
-                                    borderRadius: 10,
+                                    borderRadius: 0,
                                     background: 'var(--bg-canvas)',
                                     border: '1px solid var(--border)',
                                     fontSize: '0.84rem',
@@ -327,7 +327,7 @@ export default function AdminCourseDetailsPage() {
             <img
               src={course.thumbnail || '/media/courses/01.jpg'}
               alt={course.title}
-              style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', borderRadius: 12 }}
+              style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', borderRadius: 0 }}
             />
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
               <span className={`ch-badge ${getStatusBadge(course.status)}`}>{course.status}</span>

@@ -186,7 +186,7 @@ export default function HomePage() {
               justifyContent: 'space-between',
               gap: 28,
               flexWrap: 'wrap',
-              borderRadius: 4,
+              borderRadius: 0,
             }}
           >
             <div style={{ maxWidth: 620 }}>

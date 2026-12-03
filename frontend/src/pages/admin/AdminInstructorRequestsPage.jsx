@@ -134,7 +134,7 @@ export default function AdminInstructorRequestsPage() {
                   <div
                     style={{
                       padding: 14,
-                      borderRadius: 12,
+                      borderRadius: 0,
                       background: 'var(--bg-canvas)',
                       border: '1px solid var(--border)',
                     }}
@@ -147,7 +147,7 @@ export default function AdminInstructorRequestsPage() {
                   <div
                     style={{
                       padding: 14,
-                      borderRadius: 12,
+                      borderRadius: 0,
                       background: 'var(--bg-canvas)',
                       border: '1px solid var(--border)',
                     }}
@@ -173,7 +173,7 @@ export default function AdminInstructorRequestsPage() {
                             key={idx}
                             style={{
                               padding: 12,
-                              borderRadius: 12,
+                              borderRadius: 0,
                               background: 'var(--bg-canvas)',
                               border: '1px solid var(--border)',
                               fontSize: '0.85rem',
@@ -216,7 +216,7 @@ export default function AdminInstructorRequestsPage() {
                               alignItems: 'center',
                               gap: 12,
                               padding: 10,
-                              borderRadius: 12,
+                              borderRadius: 0,
                               background: 'var(--bg-canvas)',
                               border: '1px solid var(--border)',
                             }}
@@ -228,7 +228,7 @@ export default function AdminInstructorRequestsPage() {
                                 width: 88,
                                 height: 62,
                                 objectFit: 'cover',
-                                borderRadius: 8,
+                                borderRadius: 0,
                                 border: '1px solid var(--border)',
                                 flexShrink: 0,
                               }}

@@ -107,7 +107,7 @@ export default function SignInPage() {
   return (
     <AuthShell title="Welcome back to CourseHub" subtitle="Sign in to access your courses and learning workspace.">
       {error && (
-        <div className="ch-badge ch-badge--danger" style={{ width: '100%', padding: '10px 14px', borderRadius: 12, marginBottom: 14 }}>
+        <div className="ch-badge ch-badge--danger" style={{ width: '100%', padding: '10px 14px', borderRadius: 0, marginBottom: 14 }}>
           {error}
         </div>
       )}

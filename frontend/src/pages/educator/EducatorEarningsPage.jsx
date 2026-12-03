@@ -51,7 +51,7 @@ export default function EducatorEarningsPage() {
     options: {
       chart: { toolbar: { show: false }, fontFamily: 'Inter, sans-serif' },
       colors: ['#a435f0'],
-      plotOptions: { bar: { borderRadius: 8, columnWidth: '48%' } },
+      plotOptions: { bar: { borderRadius: 0, columnWidth: '48%' } },
       dataLabels: { enabled: false },
       xaxis: { categories: monthly.map((m) => m.month) },
       yaxis: { labels: { formatter: (val) => `$${Math.round(val)}` } },
@@ -133,7 +133,7 @@ export default function EducatorEarningsPage() {
                   key={row.courseId}
                   style={{
                     padding: 12,
-                    borderRadius: 12,
+                    borderRadius: 0,
                     background: 'var(--bg-canvas)',
                     border: '1px solid var(--border)',
                     display: 'flex',

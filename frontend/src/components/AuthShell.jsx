@@ -17,7 +17,7 @@ export default function AuthShell({ title, subtitle, children }) {
               and role-based workspaces in one platform.
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14, marginTop: 28 }}>
-              <div style={{ padding: 16, borderRadius: 4, background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.12)' }}>
+              <div style={{ padding: 16, borderRadius: 0, background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.12)' }}>
                 <strong style={{ fontSize: '1.2rem', fontFamily: 'var(--font-display)', color: '#d8b4fe' }}>
                   3 Workspaces
                 </strong>
@@ -25,7 +25,7 @@ export default function AuthShell({ title, subtitle, children }) {
                   Student, Educator &amp; Admin
                 </div>
               </div>
-              <div style={{ padding: 16, borderRadius: 4, background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.12)' }}>
+              <div style={{ padding: 16, borderRadius: 0, background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.12)' }}>
                 <strong style={{ fontSize: '1.2rem', fontFamily: 'var(--font-display)', color: '#eceb98' }}>
                   JWT + OTP
                 </strong>

@@ -230,7 +230,7 @@ export default function AllCoursesPage({ insideStudent = false }) {
                 <img
                   src={course.thumbnail || course.image || '/media/udemy/web_dev_1.jpg'}
                   alt={course.title}
-                  style={{ width: 220, height: 124, objectFit: 'cover', borderRadius: 4 }}
+                  style={{ width: 220, height: 124, objectFit: 'cover', borderRadius: 0 }}
                 />
                 <div>
                   <span className="ch-badge ch-badge--teal">

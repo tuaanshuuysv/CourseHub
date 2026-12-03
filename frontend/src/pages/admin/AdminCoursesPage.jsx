@@ -193,7 +193,7 @@ export default function AdminCoursesPage() {
                             <img
                               src={c.thumbnail || '/media/courses/01.jpg'}
                               alt={c.title}
-                              style={{ width: 62, height: 42, objectFit: 'cover', borderRadius: 8 }}
+                              style={{ width: 62, height: 42, objectFit: 'cover', borderRadius: 0 }}
                             />
                             <div>
                               <Link to={`/admin/courses/${c._id}`} style={{ fontWeight: 700, color: 'var(--ink)' }}>

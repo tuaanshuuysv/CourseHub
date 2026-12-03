@@ -197,7 +197,7 @@ export default function CourseDetailsPage({ insideStudent = false }) {
               Close Preview
             </button>
           </div>
-          <video key={previewUrl} controls autoPlay style={{ width: '100%', maxHeight: 420, borderRadius: 12 }}>
+          <video key={previewUrl} controls autoPlay style={{ width: '100%', maxHeight: 420, borderRadius: 0 }}>
             <source src={previewUrl} type="video/mp4" />
           </video>
         </div>
@@ -225,7 +225,7 @@ export default function CourseDetailsPage({ insideStudent = false }) {
               {(course.curriculum || []).map((sec, idx) => {
                 const open = openSections.includes(idx);
                 return (
-                  <div key={sec._id || idx} style={{ border: '1px solid var(--border)', borderRadius: 14, overflow: 'hidden' }}>
+                  <div key={sec._id || idx} style={{ border: '1px solid var(--border)', borderRadius: 0, overflow: 'hidden' }}>
                     <button
                       type="button"
                       onClick={() =>
@@ -391,7 +391,7 @@ export default function CourseDetailsPage({ insideStudent = false }) {
                     <div
                       style={{
                         padding: 12,
-                        borderRadius: 12,
+                        borderRadius: 0,
                         background: 'var(--bg-canvas)',
                         border: '1px solid var(--border)',
                       }}
@@ -416,7 +416,7 @@ export default function CourseDetailsPage({ insideStudent = false }) {
                     <div
                       style={{
                         padding: 12,
-                        borderRadius: 12,
+                        borderRadius: 0,
                         background: 'var(--bg-canvas)',
                         border: '1px solid var(--border)',
                       }}
@@ -456,7 +456,7 @@ export default function CourseDetailsPage({ insideStudent = false }) {
                           alignItems: 'center',
                           gap: 10,
                           padding: 8,
-                          borderRadius: 10,
+                          borderRadius: 0,
                           background: 'var(--bg-canvas)',
                           border: '1px solid var(--border)',
                         }}
@@ -464,7 +464,7 @@ export default function CourseDetailsPage({ insideStudent = false }) {
                         <img
                           src={cert.imageUrl}
                           alt={cert.name}
-                          style={{ width: 54, height: 40, objectFit: 'cover', borderRadius: 6, flexShrink: 0 }}
+                          style={{ width: 54, height: 40, objectFit: 'cover', borderRadius: 0, flexShrink: 0 }}
                         />
                         <span style={{ fontSize: '0.82rem', fontWeight: 600 }}>{cert.name}</span>
                       </a>
@@ -485,7 +485,7 @@ export default function CourseDetailsPage({ insideStudent = false }) {
                 gap: 10,
                 marginBottom: 18,
                 padding: 14,
-                borderRadius: 12,
+                borderRadius: 0,
                 background: 'var(--bg-canvas)',
               }}
             >
@@ -549,7 +549,7 @@ export default function CourseDetailsPage({ insideStudent = false }) {
           <img
             src={course.thumbnail || course.image || '/media/courses/01.jpg'}
             alt={course.title}
-            style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', borderRadius: 14, marginBottom: 18 }}
+            style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', borderRadius: 0, marginBottom: 18 }}
           />
           <div style={{ display: 'flex', alignItems: 'baseline', gap: 10, marginBottom: 16 }}>
             <strong style={{ fontSize: '2rem', fontFamily: 'var(--font-display)', color: 'var(--teal-dark)' }}>
