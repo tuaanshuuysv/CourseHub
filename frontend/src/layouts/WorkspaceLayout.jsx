@@ -209,11 +209,11 @@ export default function WorkspaceLayout({ variant = 'student', title, subtitle, 
 
         <div className="ch-main">
           <header className="ch-topbar">
-            <div>
+            <div style={{ minWidth: 0, flex: 1 }}>
               <h1 style={{ fontSize: '1.28rem', fontWeight: 800 }}>{title}</h1>
               {subtitle && <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--ink-muted)' }}>{subtitle}</p>}
             </div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'nowrap', flexShrink: 0 }}>
               {actions}
               {workspaceSwitchTarget && (
                 <Link

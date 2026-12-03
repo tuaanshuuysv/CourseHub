@@ -447,7 +447,12 @@ button, input, select, textarea {
   flex-shrink: 0;
   color: var(--ink-muted);
   cursor: pointer;
+  outline: none;
   transition: color 0.15s ease, border-color 0.15s ease;
+}
+.ch-udemy-tab:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: -2px;
 }
 .ch-udemy-tab:hover {
   color: var(--ink);
@@ -863,7 +868,204 @@ button, input, select, textarea {
   gap: 10px;
 }
 
+/* Khung ho so hoc vien sac net phong cach Udemy */
+.ch-profile-banner {
+  background: linear-gradient(125deg, #1c1d1f 0%, #23252a 64%, #2d1a4d 100%);
+  color: #ffffff;
+  border: 1px solid #1c1d1f;
+  border-radius: 4px;
+  padding: 26px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  position: relative;
+  overflow: hidden;
+  border-top: 3px solid var(--teal);
+}
+.ch-profile-banner__identity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+  flex: 1;
+}
+.ch-profile-avatar-wrap {
+  position: relative;
+  width: 88px;
+  height: 88px;
+  flex-shrink: 0;
+}
+.ch-profile-avatar-img {
+  width: 88px;
+  height: 88px;
+  border-radius: 4px;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  background: #2d2f31;
+}
+.ch-profile-avatar-trigger {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  border: 1px solid #1c1d1f;
+  background: var(--teal);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.ch-profile-avatar-trigger:hover {
+  background: var(--teal-dark);
+}
+.ch-profile-banner__meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: #d1d7dc;
+}
+.ch-profile-banner__meta span,
+.ch-profile-banner__meta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ch-profile-banner__meta a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+.ch-profile-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(108px, 1fr));
+  gap: 10px;
+  flex-shrink: 0;
+}
+.ch-profile-stat {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  padding: 12px 14px;
+  min-width: 112px;
+  text-align: left;
+}
+.ch-profile-stat__label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #c4c9cf;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ch-profile-stat__val {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-top: 6px;
+  line-height: 1.15;
+}
+.ch-profile-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.42fr) minmax(245px, 0.72fr);
+  gap: 20px;
+  align-items: start;
+}
+.ch-profile-panel {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.ch-profile-panel__head {
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--border);
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.ch-profile-panel__eyebrow {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--teal-dark);
+  margin-bottom: 3px;
+}
+.ch-profile-panel__body {
+  padding: 22px 24px;
+}
+.ch-profile-panel__foot {
+  padding: 15px 24px;
+  border-top: 1px solid var(--border);
+  background: #f7f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.ch-profile-subcard {
+  padding: 16px 18px;
+  border-radius: 4px;
+  background: #f7f9fa;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ch-profile-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.ch-profile-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  background: #f7f9fa;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+.ch-profile-step__num {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
 /* Dap ung kich thuoc man hinh (Responsive) */
+@media (max-width: 1140px) {
+  .ch-profile-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .ch-profile-stats {
+    width: 100%;
+  }
+}
 @media (max-width: 1024px) {
   .ch-auth,
   .ch-learning-grid {
@@ -875,6 +1077,11 @@ button, input, select, textarea {
   }
   .ch-udemy-hero {
     padding: 28px 20px;
+  }
+}
+@media (max-width: 920px) {
+  .ch-profile-grid {
+    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 900px) {
@@ -889,8 +1096,14 @@ button, input, select, textarea {
 @media (max-width: 680px) {
   .ch-grid-2,
   .ch-grid-3,
-  .ch-grid-4 {
+  .ch-grid-4,
+  .ch-profile-stats,
+  .ch-profile-steps {
     grid-template-columns: 1fr;
+  }
+  .ch-profile-banner__identity {
+    flex-direction: column;
+    align-items: flex-start;
   }
   .ch-pub-search {
     display: none;
