@@ -73,7 +73,7 @@ export default function EducatorDashboardPage() {
   const chartData = {
     options: {
       chart: { toolbar: { show: false }, fontFamily: 'Be Vietnam Pro, sans-serif' },
-      colors: ['#0f766e'],
+      colors: ['#a435f0'],
       stroke: { curve: 'smooth', width: 3 },
       fill: { type: 'gradient', gradient: { opacityFrom: 0.28, opacityTo: 0.03 } },
       dataLabels: { enabled: false },

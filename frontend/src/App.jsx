@@ -39,7 +39,7 @@ function ToastBanner() {
   if (!toast) return null;
   return (
     <div className="ch-toast">
-      <FaCheckCircle style={{ color: toast.tone === 'danger' ? '#f87171' : '#5eead4' }} />
+      <FaCheckCircle style={{ color: toast.tone === 'danger' ? '#f87171' : '#d8b4fe' }} />
       <span>{toast.message}</span>
     </div>
   );

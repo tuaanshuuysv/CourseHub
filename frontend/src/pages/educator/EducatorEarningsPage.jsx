@@ -50,7 +50,7 @@ export default function EducatorEarningsPage() {
   const barChart = {
     options: {
       chart: { toolbar: { show: false }, fontFamily: 'Be Vietnam Pro, sans-serif' },
-      colors: ['#0f766e'],
+      colors: ['#a435f0'],
       plotOptions: { bar: { borderRadius: 8, columnWidth: '48%' } },
       dataLabels: { enabled: false },
       xaxis: { categories: monthly.map((m) => m.month) },

@@ -59,7 +59,7 @@ export default function AdminDashboardPage() {
   const revenueChart = {
     options: {
       chart: { toolbar: { show: false }, fontFamily: 'Be Vietnam Pro, sans-serif' },
-      colors: ['#0f766e'],
+      colors: ['#a435f0'],
       stroke: { curve: 'smooth', width: 3 },
       fill: { type: 'gradient', gradient: { opacityFrom: 0.25, opacityTo: 0.02 } },
       dataLabels: { enabled: false },
