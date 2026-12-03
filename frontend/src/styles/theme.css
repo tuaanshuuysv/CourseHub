@@ -281,23 +281,25 @@ button, input, select, textarea {
 .ch-pub-header__inner {
   max-width: 1340px;
   margin: 0 auto;
-  padding: 12px 24px;
+  padding: 12px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: 12px;
 }
 .ch-pub-nav {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
+  flex-shrink: 0;
 }
 .ch-pub-nav a {
-  padding: 8px 12px;
+  padding: 6px 9px;
   border-radius: 4px;
   font-weight: 600;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   color: var(--ink);
+  white-space: nowrap;
   transition: color 0.15s ease;
 }
 .ch-pub-nav a:hover,
@@ -306,7 +308,8 @@ button, input, select, textarea {
 }
 .ch-pub-search {
   flex: 1;
-  max-width: 460px;
+  min-width: 180px;
+  max-width: 440px;
   position: relative;
 }
 .ch-pub-search input {
@@ -426,7 +429,7 @@ button, input, select, textarea {
 /* He thong tab danh muc kieu Udemy */
 .ch-udemy-tabs {
   display: flex;
-  gap: 18px;
+  gap: 14px;
   flex-wrap: wrap;
   border-bottom: 1px solid var(--border);
   margin-bottom: 22px;
@@ -436,8 +439,9 @@ button, input, select, textarea {
   border: none;
   border-bottom: 2px solid transparent;
   padding: 10px 2px;
-  font-size: 0.94rem;
+  font-size: 0.88rem;
   font-weight: 700;
+  white-space: nowrap;
   color: var(--ink-muted);
   cursor: pointer;
   transition: color 0.15s ease, border-color 0.15s ease;
@@ -839,26 +843,24 @@ button, input, select, textarea {
 /* Dap ung kich thuoc man hinh (Responsive) */
 @media (max-width: 1024px) {
   .ch-auth,
-  .ch-learning-grid,
-  .ch-grid-4 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .ch-auth,
   .ch-learning-grid {
     grid-template-columns: 1fr;
   }
+  .ch-grid-4,
   .ch-grid-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .ch-udemy-hero {
+    padding: 28px 20px;
+  }
+}
+@media (max-width: 900px) {
   .ch-shell {
     grid-template-columns: 1fr;
   }
   .ch-sidebar {
     position: static;
     height: auto;
-  }
-  .ch-udemy-hero {
-    padding: 28px 20px;
   }
 }
 @media (max-width: 680px) {

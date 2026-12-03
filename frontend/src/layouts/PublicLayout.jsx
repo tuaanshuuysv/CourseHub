@@ -68,7 +68,7 @@ export default function PublicLayout({ children }) {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search for anything (React, Python, Figma, AWS...)"
+              placeholder="Search for courses..."
             />
           </form>
 
