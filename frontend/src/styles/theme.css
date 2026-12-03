@@ -1,35 +1,35 @@
-/* Bien thiet ke (Design Tokens) cho he thong giao dien CourseHub */
+/* Bien thiet ke (Design Tokens) phong cach Udemy cho toan bo he thong CourseHub */
 :root {
-  --bg-canvas: #f5f6f3;
+  --bg-canvas: #f7f9fa;
   --bg-surface: #ffffff;
-  --bg-subtle: #eef1ec;
-  --ink: #18181b;
-  --ink-secondary: #3f3f46;
-  --ink-muted: #71717a;
-  --teal: #0f766e;
-  --teal-dark: #115e59;
-  --teal-bright: #14b8a6;
-  --teal-soft: #e6f7f5;
-  --coral: #ea580c;
-  --coral-soft: #fff1e8;
-  --amber: #d97706;
-  --amber-soft: #fef3c7;
-  --indigo: #4f46e5;
-  --indigo-soft: #eef2ff;
-  --danger: #dc2626;
+  --bg-subtle: #f0f2f5;
+  --ink: #1c1d1f;
+  --ink-secondary: #2d2f31;
+  --ink-muted: #6a6f73;
+  --teal: #a435f0;
+  --teal-dark: #8710d8;
+  --teal-bright: #c084fc;
+  --teal-soft: #f5ebff;
+  --coral: #5624d0;
+  --coral-soft: #ede9fe;
+  --amber: #b4690e;
+  --amber-soft: #eceb98;
+  --indigo: #5624d0;
+  --indigo-soft: #ede9fe;
+  --danger: #b91c1c;
   --danger-soft: #fee2e2;
-  --success: #059669;
-  --success-soft: #d1fae5;
-  --border: #e4e4e7;
-  --border-strong: #d4d4d8;
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
-  --radius-xl: 26px;
-  --shadow-xs: 0 1px 2px rgba(24, 24, 27, 0.04);
-  --shadow-sm: 0 4px 14px rgba(24, 24, 27, 0.05);
-  --shadow-md: 0 12px 30px -8px rgba(24, 24, 27, 0.09);
-  --font-display: 'Outfit', 'Be Vietnam Pro', system-ui, sans-serif;
+  --success: #166534;
+  --success-soft: #dcfce7;
+  --border: #d1d7dc;
+  --border-strong: #1c1d1f;
+  --radius-sm: 4px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --shadow-xs: 0 1px 2px rgba(28, 29, 31, 0.06);
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 16px rgba(28, 29, 31, 0.14);
+  --font-display: 'Plus Jakarta Sans', 'Be Vietnam Pro', system-ui, sans-serif;
   --font-body: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
 }
 
@@ -47,7 +47,7 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 15px;
-  line-height: 1.55;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -72,14 +72,14 @@ button, input, select, textarea {
   font-family: inherit;
 }
 
-/* Dinh dang thuong hieu CourseHub */
+/* Dinh dang thuong hieu CourseHub phong cach Udemy */
 .ch-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.32rem;
+  font-size: 1.38rem;
   letter-spacing: -0.03em;
   color: var(--ink);
 }
@@ -90,22 +90,22 @@ button, input, select, textarea {
   color: #ffffff;
 }
 .ch-brand--dark .ch-brand__text span {
-  color: #5eead4;
+  color: var(--teal-bright);
 }
 
-/* He thong nut bam (Buttons) */
+/* He thong nut bam vuong vuc sac net kieu Udemy */
 .ch-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
   padding: 10px 18px;
-  border-radius: 999px;
-  font-weight: 600;
-  font-size: 0.9rem;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.88rem;
   border: 1px solid transparent;
   cursor: pointer;
-  transition: all 0.18s ease;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
   white-space: nowrap;
 }
 .ch-btn--sm {
@@ -113,41 +113,44 @@ button, input, select, textarea {
   font-size: 0.82rem;
 }
 .ch-btn--lg {
-  padding: 13px 24px;
-  font-size: 0.98rem;
+  padding: 13px 22px;
+  font-size: 0.96rem;
 }
 .ch-btn--primary {
   background: var(--teal);
   color: #ffffff;
+  border-color: var(--teal);
 }
 .ch-btn--primary:hover {
   background: var(--teal-dark);
-  transform: translateY(-1px);
+  border-color: var(--teal-dark);
 }
 .ch-btn--coral {
   background: var(--coral);
   color: #ffffff;
+  border-color: var(--coral);
 }
 .ch-btn--coral:hover {
-  background: #c2410c;
-  transform: translateY(-1px);
+  background: #401b9c;
+  border-color: #401b9c;
 }
 .ch-btn--dark {
   background: var(--ink);
   color: #ffffff;
+  border-color: var(--ink);
 }
 .ch-btn--dark:hover {
-  background: #27272a;
+  background: #2d2f31;
 }
 .ch-btn--outline {
   background: var(--bg-surface);
-  border-color: var(--border-strong);
+  border-color: var(--ink);
   color: var(--ink);
 }
 .ch-btn--outline:hover {
-  border-color: var(--teal);
-  color: var(--teal);
-  background: var(--teal-soft);
+  background: rgba(28, 29, 31, 0.06);
+  border-color: var(--ink);
+  color: var(--ink);
 }
 .ch-btn--ghost {
   background: transparent;
@@ -160,31 +163,37 @@ button, input, select, textarea {
 .ch-btn--danger-soft {
   background: var(--danger-soft);
   color: var(--danger);
+  border-color: #fecaca;
 }
 .ch-btn--danger-soft:hover {
   background: var(--danger);
   color: #ffffff;
+  border-color: var(--danger);
+}
+.ch-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
 
-/* Nhan trang thai (Badges & Pills) */
+/* Nhan trang thai (Badges) vuong gon chuan Udemy */
 .ch-badge {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  font-weight: 700;
 }
 .ch-badge--teal { background: var(--teal-soft); color: var(--teal-dark); }
 .ch-badge--coral { background: var(--coral-soft); color: var(--coral); }
-.ch-badge--amber { background: var(--amber-soft); color: var(--amber); }
+.ch-badge--amber { background: var(--amber-soft); color: #3d3c0a; }
 .ch-badge--success { background: var(--success-soft); color: var(--success); }
 .ch-badge--danger { background: var(--danger-soft); color: var(--danger); }
 .ch-badge--indigo { background: var(--indigo-soft); color: var(--indigo); }
 .ch-badge--neutral { background: var(--bg-subtle); color: var(--ink-secondary); }
 
-/* Khung the (Cards) */
+/* Khung the (Cards) sac net vien xam chuan Udemy */
 .ch-card {
   background: var(--bg-surface);
   border: 1px solid var(--border);
@@ -195,12 +204,11 @@ button, input, select, textarea {
   padding: 22px;
 }
 .ch-card--hover {
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  transition: box-shadow 0.18s ease, border-color 0.18s ease;
 }
 .ch-card--hover:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-md);
-  border-color: #cbd5e1;
+  box-shadow: var(--shadow-sm);
+  border-color: #9da4ab;
 }
 
 /* Thanh phan bieu mau (Form controls) */
@@ -211,16 +219,16 @@ button, input, select, textarea {
 }
 .ch-label {
   font-size: 0.84rem;
-  font-weight: 600;
-  color: var(--ink-secondary);
+  font-weight: 700;
+  color: var(--ink);
 }
 .ch-input,
 .ch-select,
 .ch-textarea {
   width: 100%;
-  padding: 10px 14px;
-  border-radius: 12px;
-  border: 1px solid var(--border-strong);
+  padding: 10px 13px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
   background: var(--bg-surface);
   color: var(--ink);
   font-size: 0.92rem;
@@ -230,61 +238,48 @@ button, input, select, textarea {
 .ch-input:focus,
 .ch-select:focus,
 .ch-textarea:focus {
-  border-color: var(--teal);
-  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+  border-color: var(--ink);
+  box-shadow: 0 0 0 2px rgba(164, 53, 240, 0.16);
 }
 
 /* Khung gioi han chieu rong */
 .ch-container {
-  max-width: 1320px;
+  max-width: 1340px;
   margin: 0 auto;
   padding: 0 24px;
 }
 
-/* Thanh chuyen nhanh vai tro (Role Switcher Strip) */
-.ch-role-strip {
-  background: var(--ink);
-  color: #e4e4e7;
-  font-size: 0.78rem;
-  padding: 6px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-.ch-role-strip__links {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-.ch-role-pill {
-  padding: 3px 11px;
-  border-radius: 999px;
-  color: #d4d4d8;
+/* Thanh thong bao khuyen mai dau trang (Udemy Smart Bar) */
+.ch-promo-bar {
+  background: #eceb98;
+  color: #1c1d1f;
+  padding: 10px 24px;
+  text-align: center;
+  font-size: 0.88rem;
   font-weight: 600;
-  transition: all 0.15s ease;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid #d6d475;
 }
-.ch-role-pill:hover,
-.ch-role-pill--active {
-  background: var(--teal-bright);
-  color: #042f2e;
-  border-color: transparent;
+.ch-promo-bar strong {
+  font-weight: 800;
+}
+.ch-promo-bar a {
+  text-decoration: underline;
+  font-weight: 700;
+  margin-left: 8px;
+  color: #1c1d1f;
 }
 
-/* Thanh dieu huong cong khai (Public Header) */
+/* Thanh dieu huong cong khai kieu Udemy */
 .ch-pub-header {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(245, 246, 243, 0.88);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--border);
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid #e4e8eb;
 }
 .ch-pub-header__inner {
-  max-width: 1320px;
+  max-width: 1340px;
   margin: 0 auto;
   padding: 12px 24px;
   display: flex;
@@ -295,41 +290,42 @@ button, input, select, textarea {
 .ch-pub-nav {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 .ch-pub-nav a {
-  padding: 8px 14px;
-  border-radius: 999px;
+  padding: 8px 12px;
+  border-radius: 4px;
   font-weight: 600;
-  font-size: 0.9rem;
-  color: var(--ink-secondary);
+  font-size: 0.88rem;
+  color: var(--ink);
+  transition: color 0.15s ease;
 }
 .ch-pub-nav a:hover,
 .ch-pub-nav a.active {
-  background: var(--bg-surface);
-  color: var(--teal);
-  box-shadow: var(--shadow-xs);
+  color: var(--coral);
 }
 .ch-pub-search {
   flex: 1;
-  max-width: 340px;
+  max-width: 460px;
   position: relative;
 }
 .ch-pub-search input {
   width: 100%;
-  padding: 9px 16px 9px 38px;
+  padding: 10px 18px 10px 42px;
   border-radius: 999px;
-  border: 1px solid var(--border-strong);
-  background: var(--bg-surface);
+  border: 1px solid var(--ink);
+  background: #f7f9fa;
   font-size: 0.88rem;
+  color: var(--ink);
   outline: none;
 }
 .ch-pub-search input:focus {
+  background: #ffffff;
   border-color: var(--teal);
 }
 .ch-pub-search svg {
   position: absolute;
-  left: 14px;
+  left: 15px;
   top: 50%;
   transform: translateY(-50%);
   color: var(--ink-muted);
@@ -343,141 +339,149 @@ button, input, select, textarea {
   position: relative;
   width: 38px;
   height: 38px;
-  border-radius: 999px;
-  border: 1px solid var(--border-strong);
-  background: var(--bg-surface);
+  border-radius: 4px;
+  border: 1px solid transparent;
+  background: transparent;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--ink-secondary);
+  color: var(--ink);
   cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 .ch-icon-btn:hover {
-  border-color: var(--teal);
+  background: var(--bg-subtle);
   color: var(--teal);
 }
 .ch-icon-btn__count {
   position: absolute;
-  top: -4px;
-  right: -4px;
+  top: 1px;
+  right: 1px;
   min-width: 18px;
   height: 18px;
   padding: 0 5px;
   border-radius: 999px;
-  background: var(--coral);
+  background: var(--teal);
   color: #ffffff;
   font-size: 0.68rem;
-  font-weight: 700;
+  font-weight: 800;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-/* Khu vuc Hero Bento */
-.ch-hero {
-  padding: 44px 0 36px;
-}
-.ch-hero-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 28px;
-  align-items: stretch;
-}
-.ch-hero-main {
-  background: var(--bg-surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
-  padding: 42px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 28px;
+/* Khu vuc Hero Banner chuan Udemy voi hop trang noi tren nen anh */
+.ch-udemy-hero {
   position: relative;
-  overflow: hidden;
+  max-width: 1340px;
+  margin: 0 auto 36px;
+  min-height: 400px;
+  background-color: #f7f9fa;
+  background-size: cover;
+  background-position: center right;
+  display: flex;
+  align-items: center;
+  padding: 40px 48px;
+  border-bottom: 1px solid var(--border);
 }
-.ch-hero-main::after {
-  content: '';
-  position: absolute;
-  right: -70px;
-  top: -70px;
-  width: 240px;
-  height: 240px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(20, 184, 166, 0.16), transparent 70%);
-  pointer-events: none;
+.ch-udemy-hero__card {
+  background: #ffffff;
+  max-width: 470px;
+  width: 100%;
+  padding: 28px 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e4e8eb;
 }
-.ch-hero-title {
-  font-size: clamp(2.1rem, 3.6vw, 3.25rem);
-  line-height: 1.08;
+.ch-udemy-hero__title {
+  font-size: clamp(1.85rem, 2.8vw, 2.35rem);
+  line-height: 1.15;
   font-weight: 800;
+  color: var(--ink);
 }
-.ch-hero-title span {
-  color: var(--teal);
+.ch-udemy-hero__sub {
+  margin: 12px 0 0;
+  font-size: 0.96rem;
+  color: var(--ink-secondary);
+  line-height: 1.55;
 }
-.ch-hero-sub {
-  font-size: 1.05rem;
-  color: var(--ink-muted);
-  max-width: 540px;
-  margin: 0;
+.ch-udemy-hero__metrics {
+  display: flex;
+  gap: 18px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #e4e8eb;
+  flex-wrap: wrap;
 }
-.ch-hero-stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  padding-top: 18px;
-  border-top: 1px solid var(--border);
-}
-.ch-hero-stat strong {
+.ch-udemy-hero__metric strong {
   display: block;
-  font-family: var(--font-display);
-  font-size: 1.45rem;
+  font-size: 1.15rem;
   font-weight: 800;
+  color: var(--ink);
 }
-.ch-hero-stat span {
-  font-size: 0.8rem;
+.ch-udemy-hero__metric span {
+  font-size: 0.76rem;
   color: var(--ink-muted);
 }
 
-.ch-hero-bento {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
-.ch-bento-feature {
-  grid-column: 1 / -1;
-  background: var(--ink);
-  color: #ffffff;
-  border-radius: var(--radius-xl);
-  padding: 22px;
-  display: grid;
-  grid-template-columns: 140px 1fr;
+/* He thong tab danh muc kieu Udemy */
+.ch-udemy-tabs {
+  display: flex;
   gap: 18px;
-  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 22px;
 }
-.ch-bento-feature img {
-  width: 140px;
-  height: 105px;
-  object-fit: cover;
-  border-radius: 14px;
+.ch-udemy-tab {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 2px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
 }
-.ch-bento-tile {
-  background: var(--bg-surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 20px;
+.ch-udemy-tab:hover {
+  color: var(--ink);
+}
+.ch-udemy-tab--active {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+/* The danh muc noi bat (Top Categories) kieu Udemy-Clone */
+.ch-cat-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 10px;
+  align-items: center;
+  text-align: center;
+  padding: 24px 18px;
+  background: #f7f9fa;
+  border: 1px solid #e4e8eb;
+  border-radius: 4px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
 }
-.ch-bento-tile--teal {
-  background: linear-gradient(135deg, #0f766e, #115e59);
-  color: #ffffff;
-  border-color: transparent;
+.ch-cat-card:hover {
+  border-color: var(--teal);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
 }
-.ch-bento-tile--coral {
-  background: var(--coral-soft);
-  border-color: #fed7aa;
+.ch-cat-card img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
+.ch-cat-card__name {
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+.ch-cat-card__count {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-top: 4px;
 }
 
 /* He thong luoi (Grids) */
@@ -485,66 +489,79 @@ button, input, select, textarea {
 .ch-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .ch-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 
-/* The khoa hoc (Course Card) */
+/* The khoa hoc sac net chuan Udemy */
 .ch-course-card {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background: var(--bg-surface);
+  background: #ffffff;
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 4px;
+  transition: box-shadow 0.18s ease, border-color 0.18s ease;
 }
 .ch-course-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-sm);
+  border-color: #9da4ab;
 }
 .ch-course-card__media {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
-  background: #e4e4e7;
+  background: #1c1d1f;
+  border-bottom: 1px solid #e4e8eb;
 }
 .ch-course-card__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.25s ease;
+}
+.ch-course-card:hover .ch-course-card__media img {
+  transform: scale(1.03);
 }
 .ch-course-card__top-tags {
   position: absolute;
-  top: 12px;
-  left: 12px;
-  right: 12px;
+  top: 10px;
+  left: 10px;
+  right: 10px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 .ch-course-card__body {
-  padding: 18px;
+  padding: 14px 16px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 7px;
   flex: 1;
 }
 .ch-course-card__title {
-  font-size: 1.03rem;
-  font-weight: 700;
-  line-height: 1.35;
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.32;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.ch-course-card__title:hover {
+  color: var(--coral);
 }
 .ch-course-card__meta {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: var(--ink-muted);
 }
 .ch-course-card__footer {
-  padding: 14px 18px;
-  border-top: 1px solid var(--border);
+  padding: 12px 16px;
+  border-top: 1px solid #eceff2;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
 }
 
 /* Bo cuc man hinh xac thuc (Auth Split Layout) */
@@ -555,9 +572,9 @@ button, input, select, textarea {
   background: var(--bg-surface);
 }
 .ch-auth__aside {
-  background: radial-gradient(circle at top left, rgba(20, 184, 166, 0.25), transparent 45%),
-    radial-gradient(circle at bottom right, rgba(234, 88, 12, 0.22), transparent 45%),
-    #18181b;
+  background: radial-gradient(circle at top left, rgba(164, 53, 240, 0.34), transparent 48%),
+    radial-gradient(circle at bottom right, rgba(86, 36, 208, 0.28), transparent 45%),
+    #1c1d1f;
   color: #ffffff;
   padding: 48px 54px;
   display: flex;
@@ -566,7 +583,7 @@ button, input, select, textarea {
 }
 .ch-auth__aside h1 {
   color: #ffffff;
-  font-size: 2.35rem;
+  font-size: 2.25rem;
   line-height: 1.15;
 }
 .ch-auth__panel {
@@ -581,7 +598,7 @@ button, input, select, textarea {
   max-width: 450px;
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
+  border-radius: 6px;
   padding: 34px;
   box-shadow: var(--shadow-sm);
 }
@@ -590,7 +607,7 @@ button, input, select, textarea {
 .ch-shell {
   min-height: 100vh;
   display: grid;
-  grid-template-columns: 266px minmax(0, 1fr);
+  grid-template-columns: 262px minmax(0, 1fr);
 }
 .ch-sidebar {
   position: sticky;
@@ -598,43 +615,43 @@ button, input, select, textarea {
   height: 100vh;
   display: flex;
   flex-direction: column;
-  padding: 22px 16px;
+  padding: 20px 14px;
   overflow-y: auto;
 }
 .ch-sidebar--student {
-  background: var(--bg-surface);
+  background: #ffffff;
   border-right: 1px solid var(--border);
 }
 .ch-sidebar--educator {
-  background: linear-gradient(180deg, #0f3d39 0%, #111827 100%);
-  color: #e2e8f0;
+  background: #1c1d1f;
+  color: #f7f9fa;
 }
 .ch-sidebar--admin {
-  background: #18181b;
-  color: #e4e4e7;
+  background: #1c1d1f;
+  color: #f7f9fa;
 }
 .ch-sidebar__group {
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  font-weight: 700;
+  font-weight: 800;
   opacity: 0.55;
   padding: 14px 12px 6px;
 }
 .ch-sidebar__nav {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 .ch-sidebar__link {
   display: flex;
   align-items: center;
   gap: 11px;
-  padding: 10px 13px;
-  border-radius: 12px;
-  font-size: 0.9rem;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 0.88rem;
   font-weight: 600;
-  transition: all 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 .ch-sidebar--student .ch-sidebar__link {
   color: var(--ink-secondary);
@@ -646,10 +663,11 @@ button, input, select, textarea {
 .ch-sidebar--student .ch-sidebar__link.active {
   background: var(--teal-soft);
   color: var(--teal-dark);
+  border-left: 3px solid var(--teal);
 }
 .ch-sidebar--educator .ch-sidebar__link,
 .ch-sidebar--admin .ch-sidebar__link {
-  color: #a1a1aa;
+  color: #c4c9cf;
 }
 .ch-sidebar--educator .ch-sidebar__link:hover,
 .ch-sidebar--admin .ch-sidebar__link:hover {
@@ -674,8 +692,7 @@ button, input, select, textarea {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(245, 246, 243, 0.9);
-  backdrop-filter: blur(12px);
+  background: #ffffff;
   border-bottom: 1px solid var(--border);
   padding: 13px 28px;
   display: flex;
@@ -693,25 +710,25 @@ button, input, select, textarea {
   background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 20px;
+  padding: 18px 20px;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   gap: 14px;
 }
 .ch-kpi__icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 13px;
+  width: 42px;
+  height: 42px;
+  border-radius: 6px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   flex-shrink: 0;
 }
 .ch-kpi__val {
   font-family: var(--font-display);
-  font-size: 1.75rem;
+  font-size: 1.7rem;
   font-weight: 800;
   line-height: 1.15;
   margin-top: 4px;
@@ -725,12 +742,12 @@ button, input, select, textarea {
 .ch-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.9rem;
+  font-size: 0.89rem;
 }
 .ch-table th {
   text-align: left;
   padding: 12px 16px;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--ink-muted);
@@ -739,7 +756,7 @@ button, input, select, textarea {
 }
 .ch-table td {
   padding: 14px 16px;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid #e4e8eb;
   vertical-align: middle;
 }
 .ch-table tr:last-child td {
@@ -749,15 +766,15 @@ button, input, select, textarea {
 /* Thanh tien do (Progress Bar) */
 .ch-progress {
   width: 100%;
-  height: 8px;
-  border-radius: 999px;
-  background: var(--bg-subtle);
+  height: 7px;
+  border-radius: 4px;
+  background: #e4e8eb;
   overflow: hidden;
 }
 .ch-progress__bar {
   height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--teal), var(--teal-bright));
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--coral), var(--teal));
 }
 
 /* Khong gian hoc video (Learning Split Studio) */
@@ -768,10 +785,10 @@ button, input, select, textarea {
   align-items: start;
 }
 .ch-video-theater {
-  background: #09090b;
-  border-radius: var(--radius-lg);
+  background: #1c1d1f;
+  border-radius: 4px;
   overflow: hidden;
-  border: 1px solid #27272a;
+  border: 1px solid #2d2f31;
 }
 .ch-video-theater video {
   width: 100%;
@@ -780,12 +797,24 @@ button, input, select, textarea {
   background: #000;
 }
 
-/* Chan trang (Footer) */
+/* Chan trang toi chuan Udemy (Dark Footer) */
 .ch-footer {
-  background: var(--bg-surface);
-  border-top: 1px solid var(--border);
-  padding: 40px 0 28px;
-  margin-top: 56px;
+  background: #1c1d1f;
+  color: #f7f9fa;
+  border-top: 1px solid #2d2f31;
+  padding: 46px 0 32px;
+  margin-top: 60px;
+}
+.ch-footer h4 {
+  color: #ffffff;
+}
+.ch-footer a {
+  color: #d1d7dc;
+  transition: color 0.15s ease;
+}
+.ch-footer a:hover {
+  color: var(--teal-bright);
+  text-decoration: underline;
 }
 
 /* Thong bao noi (Toast) */
@@ -794,10 +823,11 @@ button, input, select, textarea {
   bottom: 24px;
   right: 24px;
   z-index: 100;
-  background: var(--ink);
+  background: #1c1d1f;
   color: #ffffff;
   padding: 12px 18px;
-  border-radius: 14px;
+  border-radius: 4px;
+  border-left: 4px solid var(--teal);
   font-size: 0.88rem;
   font-weight: 600;
   box-shadow: var(--shadow-md);
@@ -808,10 +838,13 @@ button, input, select, textarea {
 
 /* Dap ung kich thuoc man hinh (Responsive) */
 @media (max-width: 1024px) {
-  .ch-hero-grid,
   .ch-auth,
   .ch-learning-grid,
   .ch-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ch-auth,
+  .ch-learning-grid {
     grid-template-columns: 1fr;
   }
   .ch-grid-3 {
@@ -824,10 +857,14 @@ button, input, select, textarea {
     position: static;
     height: auto;
   }
+  .ch-udemy-hero {
+    padding: 28px 20px;
+  }
 }
 @media (max-width: 680px) {
   .ch-grid-2,
-  .ch-grid-3 {
+  .ch-grid-3,
+  .ch-grid-4 {
     grid-template-columns: 1fr;
   }
   .ch-pub-search {

@@ -177,8 +177,8 @@ export default function WorkspaceLayout({ variant = 'student', title, subtitle, 
                 to={workspaceSwitchTarget.to}
                 className="ch-sidebar__link"
                 style={{
-                  background: isDarkSidebar ? 'rgba(20,184,166,0.16)' : 'var(--teal-soft)',
-                  color: isDarkSidebar ? '#5eead4' : 'var(--teal-dark)',
+                  background: isDarkSidebar ? 'rgba(164,53,240,0.22)' : 'var(--teal-soft)',
+                  color: isDarkSidebar ? '#d8b4fe' : 'var(--teal-dark)',
                   fontWeight: 700,
                 }}
               >
