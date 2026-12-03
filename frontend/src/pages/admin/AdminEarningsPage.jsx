@@ -46,7 +46,7 @@ export default function AdminEarningsPage() {
 
   const chart = {
     options: {
-      chart: { toolbar: { show: false }, fontFamily: 'Be Vietnam Pro, sans-serif' },
+      chart: { toolbar: { show: false }, fontFamily: 'IBM Plex Sans, sans-serif' },
       colors: ['#a435f0'],
       plotOptions: { bar: { borderRadius: 6, columnWidth: '48%' } },
       dataLabels: { enabled: false },

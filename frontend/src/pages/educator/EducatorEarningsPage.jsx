@@ -49,7 +49,7 @@ export default function EducatorEarningsPage() {
 
   const barChart = {
     options: {
-      chart: { toolbar: { show: false }, fontFamily: 'Be Vietnam Pro, sans-serif' },
+      chart: { toolbar: { show: false }, fontFamily: 'IBM Plex Sans, sans-serif' },
       colors: ['#a435f0'],
       plotOptions: { bar: { borderRadius: 8, columnWidth: '48%' } },
       dataLabels: { enabled: false },
