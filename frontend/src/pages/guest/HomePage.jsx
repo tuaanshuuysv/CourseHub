@@ -73,7 +73,9 @@ export default function HomePage() {
       <section style={{ padding: '12px 0 42px' }}>
         <div className="ch-container">
           <div style={{ marginBottom: 14 }}>
-            <h2 style={{ fontSize: '1.85rem', fontWeight: 800 }}>A broad selection of courses</h2>
+            <h2 className="ch-udemy-serif" style={{ fontSize: '2rem', fontWeight: 700 }}>
+              A broad selection of courses
+            </h2>
             <p style={{ margin: '6px 0 0', color: 'var(--ink-secondary)', fontSize: '0.98rem' }}>
               Choose from approved online video courses taught by verified educators across core technology tracks.
             </p>
@@ -191,7 +193,7 @@ export default function HomePage() {
               <span className="ch-badge" style={{ background: 'rgba(164,53,240,0.28)', color: '#d8b4fe' }}>
                 Teach on CourseHub
               </span>
-              <h2 style={{ color: '#ffffff', fontSize: '1.75rem', marginTop: 10 }}>
+              <h2 className="ch-udemy-serif" style={{ color: '#ffffff', fontSize: '1.9rem', marginTop: 10 }}>
                 Become an instructor and inspire motivated learners
               </h2>
               <p style={{ color: '#c4c9cf', margin: '10px 0 0', fontSize: '0.94rem', lineHeight: 1.6 }}>
