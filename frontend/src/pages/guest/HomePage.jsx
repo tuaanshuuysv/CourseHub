@@ -1,225 +1,214 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FaArrowRight, FaCheckCircle, FaPlayCircle, FaSearch, FaStar } from 'react-icons/fa';
+import { FaArrowRight, FaChalkboardTeacher, FaPlayCircle } from 'react-icons/fa';
 import PublicLayout from '@/layouts/PublicLayout';
 import CourseCard from '@/components/CourseCard';
 import { useCourseHub } from '@/context/CourseHubContext';
 
-// Man hinh trang chu gioi thieu nen tang va danh muc khoa hoc noi bat
+// Anh minh hoa cho tung danh muc khoa hoc tren trang chu phong cach Udemy
+const CATEGORY_IMAGE_MAP = {
+  'web-development': '/media/udemy/cat_web_development.png',
+  'ui-ux-design': '/media/udemy/cat_design.png',
+  'data-science-analytics': '/media/udemy/cat_data_science.png',
+  'mobile-engineering': '/media/udemy/cat_python.png',
+  'cloud-devops': '/media/udemy/cat_aws.png',
+  'digital-marketing': '/media/udemy/cat_marketing.png',
+};
+
+// Man hinh trang chu phong cach Udemy ket noi truc tiep du lieu MongoDB
 export default function HomePage() {
   const { courses, categories, platformStats } = useCourseHub();
   const [selectedCategory, setSelectedCategory] = useState('All');
 
   const liveCourses = courses.filter((c) => c.status === 'Live');
-  const activePromo = platformStats?.activePromo || null;
+  const activeCatObj = categories.find((cat) => cat.name === selectedCategory) || null;
   const filtered =
     selectedCategory === 'All'
       ? liveCourses
       : liveCourses.filter(
           (c) => (typeof c.category === 'object' ? c.category?.name : c.category) === selectedCategory
         );
-  const heroCourse = liveCourses[0];
-  const heroRating =
-    heroCourse?.rating?.count > 0 ? Number(heroCourse.rating.average || 0).toFixed(1) : 'New';
 
   return (
     <PublicLayout>
-      <section className="ch-hero">
-        <div className="ch-container">
-          <div className="ch-hero-grid">
-            <div className="ch-hero-main">
-              <div>
-                <span className="ch-badge ch-badge--teal" style={{ marginBottom: 16 }}>
-                  <FaCheckCircle /> MERN Stack Online Learning Platform
-                </span>
-                <h1 className="ch-hero-title">
-                  Learn faster inside a <span>focused</span> course workspace.
-                </h1>
-                <p className="ch-hero-sub" style={{ marginTop: 16 }}>
-                  Discover curated courses with structured video lessons, real-time progress tracking,
-                  interactive lecture quizzes, and daily learning streaks.
-                </p>
+      {/* Hero Banner chuan Udemy voi hop thong diep noi ben trai */}
+      <section
+        className="ch-udemy-hero"
+        style={{ backgroundImage: 'url(/media/udemy/hero_img.png)' }}
+      >
+        <div className="ch-udemy-hero__card">
+          <h1 className="ch-udemy-hero__title">Skills that drive your career forward</h1>
+          <p className="ch-udemy-hero__sub">
+            Learn web engineering, product design, data pipelines, and cloud infrastructure with structured video
+            lessons, interactive quizzes, and daily learning streaks.
+          </p>
 
-                <div style={{ display: 'flex', gap: 12, marginTop: 26, flexWrap: 'wrap' }}>
-                  <Link to="/courses" className="ch-btn ch-btn--primary ch-btn--lg">
-                    Explore All Courses <FaArrowRight />
-                  </Link>
-                  <Link to="/student/dashboard" className="ch-btn ch-btn--outline ch-btn--lg">
-                    <FaPlayCircle /> Open Student Workspace
-                  </Link>
-                </div>
-              </div>
+          <div style={{ display: 'flex', gap: 10, marginTop: 20, flexWrap: 'wrap' }}>
+            <Link to="/courses" className="ch-btn ch-btn--dark">
+              Explore Courses <FaArrowRight size={12} />
+            </Link>
+            <Link to="/student/dashboard" className="ch-btn ch-btn--outline">
+              <FaPlayCircle size={13} /> My Learning
+            </Link>
+          </div>
 
-              <div className="ch-hero-stats">
-                <div className="ch-hero-stat">
-                  <strong>{platformStats?.liveCourses || liveCourses.length}</strong>
-                  <span>Live Courses</span>
-                </div>
-                <div className="ch-hero-stat">
-                  <strong>{platformStats?.categoriesCount || categories.length}</strong>
-                  <span>Disciplines</span>
-                </div>
-                <div className="ch-hero-stat">
-                  <strong>{platformStats?.instructorsCount ?? 0}</strong>
-                  <span>Verified Educators</span>
-                </div>
-              </div>
+          <div className="ch-udemy-hero__metrics">
+            <div className="ch-udemy-hero__metric">
+              <strong>{platformStats?.liveCourses || liveCourses.length}</strong>
+              <span>Live Courses</span>
             </div>
-
-            <div className="ch-hero-bento">
-              {heroCourse && (
-                <div className="ch-bento-feature">
-                  <img src={heroCourse.thumbnail || heroCourse.image} alt={heroCourse.title} />
-                  <div>
-                    <span className="ch-badge" style={{ background: 'rgba(20,184,166,0.2)', color: '#5eead4' }}>
-                      Featured Course
-                    </span>
-                    <h3 style={{ color: '#fff', fontSize: '1.08rem', marginTop: 8 }}>{heroCourse.title}</h3>
-                    <div style={{ fontSize: '0.82rem', color: '#a1a1aa', marginTop: 6 }}>
-                      By {heroCourse.instructor?.name} |{' '}
-                      <FaStar style={{ color: '#f59e0b', verticalAlign: '-2px' }} /> {heroRating}
-                    </div>
-                    <Link
-                      to={`/courses/${heroCourse._id}`}
-                      style={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        gap: 6,
-                        color: '#5eead4',
-                        fontSize: '0.84rem',
-                        fontWeight: 700,
-                        marginTop: 10,
-                      }}
-                    >
-                      Inspect syllabus <FaArrowRight />
-                    </Link>
-                  </div>
-                </div>
-              )}
-
-              <div className="ch-bento-tile ch-bento-tile--teal">
-                <div style={{ fontSize: '0.78rem', opacity: 0.85, fontWeight: 700 }}>EDUCATOR STUDIO</div>
-                <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 800 }}>
-                  Publish &amp; Track Revenue
-                </div>
-                <Link
-                  to="/instructor/dashboard"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.84rem', fontWeight: 700, color: '#ccfbf1' }}
-                >
-                  Go to Educator Portal <FaArrowRight size={12} />
-                </Link>
-              </div>
-
-              {activePromo ? (
-                <div className="ch-bento-tile ch-bento-tile--coral">
-                  <div style={{ fontSize: '0.78rem', color: 'var(--coral)', fontWeight: 700 }}>ACTIVE PROMO</div>
-                  <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 800 }}>
-                    Code: {activePromo.code}
-                  </div>
-                  <Link
-                    to="/student/cart"
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.84rem', fontWeight: 700, color: 'var(--coral)' }}
-                  >
-                    Apply {activePromo.discountPercent}% off in Cart <FaArrowRight size={12} />
-                  </Link>
-                </div>
-              ) : (
-                <div className="ch-bento-tile ch-bento-tile--coral">
-                  <div style={{ fontSize: '0.78rem', color: 'var(--coral)', fontWeight: 700 }}>LEARNING COMMUNITY</div>
-                  <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 800 }}>
-                    {platformStats?.learnersCount ?? 0} Active Learners
-                  </div>
-                  <Link
-                    to="/courses"
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.84rem', fontWeight: 700, color: 'var(--coral)' }}
-                  >
-                    Browse Catalog <FaArrowRight size={12} />
-                  </Link>
-                </div>
-              )}
+            <div className="ch-udemy-hero__metric">
+              <strong>{platformStats?.categoriesCount || categories.length}</strong>
+              <span>Categories</span>
+            </div>
+            <div className="ch-udemy-hero__metric">
+              <strong>{platformStats?.instructorsCount ?? 0}</strong>
+              <span>Verified Educators</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section style={{ padding: '18px 0 10px' }}>
+      {/* Khu vuc chon loc khoa hoc theo tab danh muc kieu Udemy */}
+      <section style={{ padding: '12px 0 42px' }}>
         <div className="ch-container">
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 16, flexWrap: 'wrap', gap: 12 }}>
-            <div>
-              <h2 style={{ fontSize: '1.6rem', fontWeight: 800 }}>Explore by Discipline</h2>
-              <p style={{ margin: 0, color: 'var(--ink-muted)', fontSize: '0.9rem' }}>
-                Browse approved courses across key technology tracks
-              </p>
-            </div>
-            <Link to="/courses" className="ch-btn ch-btn--sm ch-btn--outline">
-              Browse Full Catalog <FaArrowRight />
-            </Link>
+          <div style={{ marginBottom: 14 }}>
+            <h2 style={{ fontSize: '1.85rem', fontWeight: 800 }}>A broad selection of courses</h2>
+            <p style={{ margin: '6px 0 0', color: 'var(--ink-secondary)', fontSize: '0.98rem' }}>
+              Choose from approved online video courses taught by verified educators across core technology tracks.
+            </p>
           </div>
 
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 24 }}>
+          <div className="ch-udemy-tabs" role="tablist">
             <button
               type="button"
+              role="tab"
+              aria-selected={selectedCategory === 'All'}
               onClick={() => setSelectedCategory('All')}
-              className={`ch-btn ch-btn--sm ${selectedCategory === 'All' ? 'ch-btn--dark' : 'ch-btn--outline'}`}
+              className={`ch-udemy-tab ${selectedCategory === 'All' ? 'ch-udemy-tab--active' : ''}`}
             >
-              All Tracks ({liveCourses.length})
+              All Courses ({liveCourses.length})
             </button>
             {categories.map((cat) => (
               <button
                 key={cat._id}
                 type="button"
+                role="tab"
+                aria-selected={selectedCategory === cat.name}
                 onClick={() => setSelectedCategory(cat.name)}
-                className={`ch-btn ch-btn--sm ${selectedCategory === cat.name ? 'ch-btn--primary' : 'ch-btn--outline'}`}
+                className={`ch-udemy-tab ${selectedCategory === cat.name ? 'ch-udemy-tab--active' : ''}`}
               >
                 {cat.name}
               </button>
             ))}
           </div>
 
+          <div
+            style={{
+              border: '1px solid var(--border)',
+              padding: '26px',
+              background: '#ffffff',
+            }}
+          >
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'flex-end',
+                gap: 16,
+                flexWrap: 'wrap',
+                marginBottom: 22,
+              }}
+            >
+              <div style={{ maxWidth: 680 }}>
+                <h3 style={{ fontSize: '1.35rem', fontWeight: 800 }}>
+                  {activeCatObj ? `Expand your skills in ${activeCatObj.name}` : 'Featured CourseHub Catalog'}
+                </h3>
+                <p style={{ margin: '6px 0 0', color: 'var(--ink-secondary)', fontSize: '0.92rem' }}>
+                  {activeCatObj?.description ||
+                    'Explore hands-on MERN, Design Systems, Data Engineering, Mobile, DevOps, and Growth tracks.'}
+                </p>
+              </div>
+              <Link
+                to={activeCatObj ? `/courses?category=${encodeURIComponent(activeCatObj.slug)}` : '/courses'}
+                className="ch-btn ch-btn--sm ch-btn--outline"
+              >
+                Explore {activeCatObj ? activeCatObj.name : 'All Courses'}
+              </Link>
+            </div>
+
+            <div className="ch-grid-4">
+              {filtered.slice(0, 8).map((course) => (
+                <CourseCard key={course._id} course={course} basePath="/courses" />
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Luoi danh muc noi bat (Top Categories) voi anh minh hoa tu Udemy-Clone */}
+      <section style={{ padding: '16px 0 46px', background: '#f7f9fa', borderTop: '1px solid #e4e8eb', borderBottom: '1px solid #e4e8eb' }}>
+        <div className="ch-container" style={{ paddingTop: 22 }}>
+          <h2 style={{ fontSize: '1.55rem', fontWeight: 800, marginBottom: 20 }}>Top categories</h2>
           <div className="ch-grid-3">
-            {filtered.slice(0, 6).map((course) => (
-              <CourseCard key={course._id} course={course} basePath="/courses" />
+            {categories.map((cat) => (
+              <Link
+                key={cat._id}
+                to={`/courses?category=${encodeURIComponent(cat.slug)}`}
+                className="ch-cat-card"
+              >
+                <img
+                  src={CATEGORY_IMAGE_MAP[cat.slug] || '/media/udemy/cat_web_development.png'}
+                  alt={cat.name}
+                />
+                <span className="ch-cat-card__name">{cat.name}</span>
+                <span className="ch-cat-card__count">
+                  {cat.coursesCount || 0} {cat.coursesCount === 1 ? 'course' : 'courses'}
+                </span>
+              </Link>
             ))}
           </div>
         </div>
       </section>
 
-      <section style={{ padding: '44px 0 10px' }}>
+      {/* Banner keu goi tro thanh Giang vien kieu Udemy */}
+      <section style={{ padding: '48px 0 12px' }}>
         <div className="ch-container">
           <div
-            className="ch-card ch-card--pad"
             style={{
-              background: 'linear-gradient(120deg, #18181b 0%, #134e4a 100%)',
-              color: '#fff',
+              background: '#1c1d1f',
+              color: '#ffffff',
+              padding: '38px 42px',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
-              gap: 24,
+              gap: 28,
               flexWrap: 'wrap',
-              padding: '34px 38px',
+              borderRadius: 4,
             }}
           >
             <div style={{ maxWidth: 620 }}>
-              <span className="ch-badge" style={{ background: 'rgba(249,115,22,0.2)', color: '#fdba74' }}>
-                Become an Instructor
+              <span className="ch-badge" style={{ background: 'rgba(164,53,240,0.28)', color: '#d8b4fe' }}>
+                Teach on CourseHub
               </span>
-              <h2 style={{ color: '#fff', fontSize: '1.7rem', marginTop: 10 }}>
-                Share your expertise with motivated CourseHub learners
+              <h2 style={{ color: '#ffffff', fontSize: '1.75rem', marginTop: 10 }}>
+                Become an instructor and inspire motivated learners
               </h2>
-              <p style={{ color: '#cbd5e1', margin: '8px 0 0', fontSize: '0.94rem' }}>
-                Apply directly from your Student Profile or open the Educator Studio to build courses and quizzes.
+              <p style={{ color: '#c4c9cf', margin: '10px 0 0', fontSize: '0.94rem', lineHeight: 1.6 }}>
+                Submit your work experience and verified certificates from your Student Profile, then build structured
+                video courses, quizzes, and track 80% net revenue inside Educator Studio.
               </p>
             </div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-              <Link to="/student/profile" className="ch-btn ch-btn--coral">
-                <FaSearch /> Apply as Instructor
+              <Link to="/student/profile" className="ch-btn ch-btn--primary ch-btn--lg">
+                <FaChalkboardTeacher /> Start Teaching Today
               </Link>
               <Link
-                to="/courses"
-                className="ch-btn ch-btn--outline"
-                style={{ background: 'rgba(255,255,255,0.1)', color: '#fff', borderColor: 'rgba(255,255,255,0.25)' }}
+                to="/instructor/dashboard"
+                className="ch-btn ch-btn--outline ch-btn--lg"
+                style={{ background: 'transparent', color: '#ffffff', borderColor: '#ffffff' }}
               >
-                Explore Catalog
+                Educator Studio
               </Link>
             </div>
           </div>

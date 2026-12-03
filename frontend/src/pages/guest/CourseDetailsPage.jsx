@@ -146,26 +146,27 @@ export default function CourseDetailsPage({ insideStudent = false }) {
       <div
         className="ch-card"
         style={{
-          background: 'linear-gradient(125deg, #18181b 0%, #115e59 100%)',
-          color: '#fff',
+          background: '#1c1d1f',
+          color: '#ffffff',
+          border: 'none',
           padding: '34px 36px',
           marginBottom: 26,
         }}
       >
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginBottom: 14 }}>
-          <span className="ch-badge" style={{ background: 'rgba(20,184,166,0.22)', color: '#99f6e4' }}>
+          <span className="ch-badge" style={{ background: 'rgba(164,53,240,0.28)', color: '#e9d5ff' }}>
             {course.category?.name || 'General'}
           </span>
-          <span className="ch-badge" style={{ background: 'rgba(249,115,22,0.22)', color: '#fdba74' }}>
+          <span className="ch-badge" style={{ background: '#eceb98', color: '#1c1d1f' }}>
             {course.level}
           </span>
         </div>
         <h1 style={{ color: '#fff', fontSize: 'clamp(1.6rem, 2.8vw, 2.25rem)', maxWidth: 820 }}>{course.title}</h1>
-        <p style={{ color: '#d4d4d8', maxWidth: 740, marginTop: 10 }}>{course.subtitle}</p>
+        <p style={{ color: '#d1d7dc', maxWidth: 740, marginTop: 10 }}>{course.subtitle}</p>
         <div style={{ display: 'flex', alignItems: 'center', gap: 20, marginTop: 18, flexWrap: 'wrap', fontSize: '0.88rem' }}>
           <a
             href="#instructor-info"
-            style={{ display: 'inline-flex', alignItems: 'center', gap: 8, color: '#fff' }}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: 8, color: '#d8b4fe' }}
           >
             <img
               src={instructorProfile?.avatar || course.instructor?.avatar || '/media/avatar/01.jpg'}
@@ -174,8 +175,9 @@ export default function CourseDetailsPage({ insideStudent = false }) {
             />
             <strong>{instructorProfile?.name || course.instructor?.name || 'Instructor'}</strong>
           </a>
-          <span>
-            <FaStar style={{ color: '#fbbf24', verticalAlign: '-2px' }} /> {ratingLabel} ({ratingCount} reviews)
+          <span style={{ color: '#f3ca8c', fontWeight: 700 }}>
+            <FaStar style={{ color: '#f3ca8c', verticalAlign: '-2px' }} /> {ratingLabel}{' '}
+            <span style={{ color: '#d8b4fe', fontWeight: 500 }}>({ratingCount} ratings)</span>
           </span>
           <span>
             <FaUsers style={{ verticalAlign: '-2px' }} /> {(course.studentsEnrolled || 0).toLocaleString()} students
